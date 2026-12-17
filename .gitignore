@@ -155,3 +155,16 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Archivos privados y verificacion local de EDSA
+logs/
+coverage/
+backups/
+*.bak
+*.dump
+uploads/
+private/
+biometric-data/
+.verification/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+.env
+.env.*
+.verification/
+# Mantener intacto el formato del HTML y CSS empresarial existente.
+frontend/landing-page/**/*.html
+frontend/landing-page/css/
+frontend/landing-page/assets/
+frontend/landing-page/js/team.js

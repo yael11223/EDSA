@@ -1,0 +1,307 @@
+[
+  {
+    "original": "common.js",
+    "destination": "frontend/landing-page/js/common.js",
+    "bytes": 783,
+    "sha256": "9bed8b7820d103bbb5ba904087b0acbfa896f116b42d8ca99619b2568a5cf97a"
+  },
+  {
+    "original": "Contacto.css",
+    "destination": "frontend/landing-page/css/Contacto.css",
+    "bytes": 6809,
+    "sha256": "985d7a0280fef2c0d843ec396f60481d8b950141499a66b7d25bd02250226893"
+  },
+  {
+    "original": "Contacto.html",
+    "destination": "frontend/landing-page/pages/Contacto.html",
+    "bytes": 9157,
+    "sha256": "9b7aa02731c6537594b76ec152f3e3bd1e662453b72147d12e51ed0de2c52216",
+    "businessTextSha256": "ae723d7d1d473237a89ab3f8c4d17e00ded50b91d763e2e25eb657f06d9fd369"
+  },
+  {
+    "original": "flip.js",
+    "destination": "frontend/landing-page/js/flip.js",
+    "bytes": 762,
+    "sha256": "e94d305320a49a7b145556ccdae2a726b5351dfdb59281fcb0c198e20c3f76ca"
+  },
+  {
+    "original": "index.html",
+    "destination": "frontend/landing-page/index.html",
+    "bytes": 17192,
+    "sha256": "e0cdaa02be8de96f838e97d1782a88f2a03ff9837b24bfa73813edfe43e2699f",
+    "businessTextSha256": "8720577f040f6ef02e1440ea7a5ff514ef738c7feea117da885341fc8da4d35d"
+  },
+  {
+    "original": "NuestroEquipo.css",
+    "destination": "frontend/landing-page/css/NuestroEquipo.css",
+    "bytes": 5632,
+    "sha256": "79bfed3e40c6f3127685c6ee72da13d432c22f0348fc650c5e3ed829819766bf"
+  },
+  {
+    "original": "NuestroEquipo.html",
+    "destination": "frontend/landing-page/pages/NuestroEquipo.html",
+    "bytes": 14463,
+    "sha256": "9289ef29b7e61c6439f0249318ef8546482b6c86ae4b127c341dacfcf5408b5f",
+    "businessTextSha256": "3993fab20521530b745d06c50edb9161ae5cad2b34927aef5feb36793859c389"
+  },
+  {
+    "original": "Proyectos.css",
+    "destination": "frontend/landing-page/css/Proyectos.css",
+    "bytes": 5127,
+    "sha256": "416bd6ef4bef6b552c53d0988490b0a5de8a87e6e2683390aaaecfbbf05ce5f5"
+  },
+  {
+    "original": "Proyectos.html",
+    "destination": "frontend/landing-page/pages/Proyectos.html",
+    "bytes": 21777,
+    "sha256": "a0b4b96c7230bcd0160c8ec79868e68eb479a9c598c53b8a03b1d1aa58831226",
+    "businessTextSha256": "52d9f216cd602f061f5e4ff082b6d005536e100de85405c8bd45b89572f92244"
+  },
+  {
+    "original": "Servicios.css",
+    "destination": "frontend/landing-page/css/Servicios.css",
+    "bytes": 7600,
+    "sha256": "7bf3cf4343662532d6eb38d81e4038ef54130fe9670684a28fd1b073e01fa8b9"
+  },
+  {
+    "original": "Servicios.html",
+    "destination": "frontend/landing-page/pages/Servicios.html",
+    "bytes": 25235,
+    "sha256": "9aebac59f41bdb95bd25974a9a6c4ced408ffff4287392aa315d019c1f7c75a8",
+    "businessTextSha256": "bc8e937a9def55ee890cc3673f147988d385851f2d8b7e6f4153b2338c7da115"
+  },
+  {
+    "original": "style.css",
+    "destination": "frontend/landing-page/css/style.css",
+    "bytes": 14027,
+    "sha256": "6ada97ff7583a04d370389ac5825c8c75c372d950c4c5c29643d4dc34f9a7d22"
+  },
+  {
+    "original": "team.js",
+    "destination": "frontend/landing-page/js/team.js",
+    "bytes": 1390,
+    "sha256": "a833a9572810458c5c999baadad849c448d7b23170e4fafc443b812ba66d30be"
+  },
+  {
+    "original": "img/01.webp",
+    "destination": "frontend/landing-page/assets/images/01.webp",
+    "bytes": 313934,
+    "sha256": "6bf0fa80be80235a75706f4ba8cc7e3bb02566785e1737aac2001ca497f34c48"
+  },
+  {
+    "original": "img/010.webp",
+    "destination": "frontend/landing-page/assets/images/010.webp",
+    "bytes": 404304,
+    "sha256": "08e8d22fbbd0d241bece46f89e4edb26fd747d77606929360b4bfec6cf164714"
+  },
+  {
+    "original": "img/02.webp",
+    "destination": "frontend/landing-page/assets/images/02.webp",
+    "bytes": 480152,
+    "sha256": "378381b703d75aaf5e7bede68dfa25a366eac5a60a09be0e6113ced7d677cfbd"
+  },
+  {
+    "original": "img/020.webp",
+    "destination": "frontend/landing-page/assets/images/020.webp",
+    "bytes": 398774,
+    "sha256": "ae6e851a1dd17b4bbd25852efb48e6c206afac6713acc15e836c9b2ceef2d58d"
+  },
+  {
+    "original": "img/03.webp",
+    "destination": "frontend/landing-page/assets/images/03.webp",
+    "bytes": 358848,
+    "sha256": "a901aabb8b020d45ca282e5c04080146559116dcb3c50df482128df7da5a8f57"
+  },
+  {
+    "original": "img/04.webp",
+    "destination": "frontend/landing-page/assets/images/04.webp",
+    "bytes": 211408,
+    "sha256": "0713aefd5d80658838d7a5637c7d9ba9cb3ad351f7221f75b4e66d3abfee3508"
+  },
+  {
+    "original": "img/05.webp",
+    "destination": "frontend/landing-page/assets/images/05.webp",
+    "bytes": 318268,
+    "sha256": "4eb8d00e0d3c6c9b826f1853daf1d59350b14e9b2004eec41e295a662539b02f"
+  },
+  {
+    "original": "img/06.webp",
+    "destination": "frontend/landing-page/assets/images/06.webp",
+    "bytes": 403702,
+    "sha256": "44ca82bcfb40869295903b21dfc8529ab80527e40a88e9c6f25a537aec0bf2fc"
+  },
+  {
+    "original": "img/07.webp",
+    "destination": "frontend/landing-page/assets/images/07.webp",
+    "bytes": 392082,
+    "sha256": "bbcb7ed6160599e93ec78c40d63f8249cc53679566e768786a16adb260bdb7b4"
+  },
+  {
+    "original": "img/5113.webp",
+    "destination": "frontend/landing-page/assets/images/5113.webp",
+    "bytes": 57748,
+    "sha256": "ef4e4d372d592f12ff8c5a80c0615a3924fab8793d866210fb598d63551515c8"
+  },
+  {
+    "original": "img/575.webp",
+    "destination": "frontend/landing-page/assets/images/575.webp",
+    "bytes": 100480,
+    "sha256": "e91d961138922c0575f30396a633e9b0250a725147387b6f807ce150ebb8e388"
+  },
+  {
+    "original": "img/aislamiento.webp",
+    "destination": "frontend/landing-page/assets/images/aislamiento.webp",
+    "bytes": 288320,
+    "sha256": "d3af9e66f9a7309b0cfefc00cc76a224c56e5dda11c004c587092ac6d123ff3e"
+  },
+  {
+    "original": "img/diseño.webp",
+    "destination": "frontend/landing-page/assets/images/diseño.webp",
+    "bytes": 121796,
+    "sha256": "56438738cbd07e342f678bad15773a16400596dc4a6df60ddf6a608dd48fdf30"
+  },
+  {
+    "original": "img/electrico.webp",
+    "destination": "frontend/landing-page/assets/images/electrico.webp",
+    "bytes": 172356,
+    "sha256": "415367d51a28ea800fecb79775b4182b4d24795b1dfa31f2dc5d0d1e561026d7"
+  },
+  {
+    "original": "img/ENSA.webp",
+    "destination": "frontend/landing-page/assets/images/ENSA.webp",
+    "bytes": 18764,
+    "sha256": "eab9cd37e16440de5cbdb9cd5c19ed31190e9b7d93e3574d6237b1c51993bd96"
+  },
+  {
+    "original": "img/estructuras.webp",
+    "destination": "frontend/landing-page/assets/images/estructuras.webp",
+    "bytes": 108690,
+    "sha256": "60b00029e2b149311222236e28705b5ac056d312c690ac29ef0ed0342f312a7c"
+  },
+  {
+    "original": "img/fabrica.webp",
+    "destination": "frontend/landing-page/assets/images/fabrica.webp",
+    "bytes": 9114,
+    "sha256": "2ca7aea6f3b5b0b869028f22bccc9ca95e5fcd5a39f262cf0f9d6fd5ff914077"
+  },
+  {
+    "original": "img/frio.webp",
+    "destination": "frontend/landing-page/assets/images/frio.webp",
+    "bytes": 294196,
+    "sha256": "cac9e528c65f209d37c0c2bd91615b0436f2a5196e52fc7769e8b11e7dfa24ea"
+  },
+  {
+    "original": "img/humano-min.webp",
+    "destination": "frontend/landing-page/assets/images/humano-min.webp",
+    "bytes": 394786,
+    "sha256": "1b0808cbcef898902ea8170ba0318cf51b5b0b199d2d63af1b6352a057bfa860"
+  },
+  {
+    "original": "img/instrumentos.webp",
+    "destination": "frontend/landing-page/assets/images/instrumentos.webp",
+    "bytes": 11446,
+    "sha256": "5d697ca18a1be1f944f7d77fba0a406d48fe23836cbb7cd41f929b9af762449f"
+  },
+  {
+    "original": "img/Logo2d.png",
+    "destination": "frontend/landing-page/assets/images/Logo2d.png",
+    "bytes": 1032992,
+    "sha256": "6b6a2d6440ee3cd0bc060ce97f2815581603c7a7af398a53910de3f774f07342"
+  },
+  {
+    "original": "img/logomejor.mp4",
+    "destination": "frontend/landing-page/assets/videos/logomejor.mp4",
+    "bytes": 2734237,
+    "sha256": "2616f6a12bde15aaff876f06e993b9e3a651ecde23b4b68f86370ee37a688294"
+  },
+  {
+    "original": "img/Logoweb.png",
+    "destination": "frontend/landing-page/assets/images/Logoweb.png",
+    "bytes": 240793,
+    "sha256": "0f7237b7132c86a365b91a95b8c0ee9340e61776558926dde8f5611644c23797"
+  },
+  {
+    "original": "img/mascara-de-soldadura.webp",
+    "destination": "frontend/landing-page/assets/images/mascara-de-soldadura.webp",
+    "bytes": 12030,
+    "sha256": "83724715dafec2eb37d27b996ba505c9b23b86d7b3f003a42e79de1e297941bd"
+  },
+  {
+    "original": "img/metal.webp",
+    "destination": "frontend/landing-page/assets/images/metal.webp",
+    "bytes": 330034,
+    "sha256": "97a4d5acddf3c8d8e8a2e74dabdc9d0abb920bb05d2e8843610a008bc82ddd26"
+  },
+  {
+    "original": "img/mision (1).webp",
+    "destination": "frontend/landing-page/assets/images/mision (1).webp",
+    "bytes": 14048,
+    "sha256": "662b82f4fcc0c48e6aa7fbb5cafe6775bfd4a9f520614ae248330cf97c2c4a64"
+  },
+  {
+    "original": "img/primero.webp",
+    "destination": "frontend/landing-page/assets/images/primero.webp",
+    "bytes": 8986,
+    "sha256": "24a336b38fb9736ab8a11324670488608b20f00b669b1a4fe2dd98f5776bcf2c"
+  },
+  {
+    "original": "img/Seguridad-min.webp",
+    "destination": "frontend/landing-page/assets/images/Seguridad-min.webp",
+    "bytes": 708638,
+    "sha256": "7b307a34efbaa21e72f7509c41a4cb9e7dc652805d8c9b196a33e59e6ec39298"
+  },
+  {
+    "original": "img/solda.webp",
+    "destination": "frontend/landing-page/assets/images/solda.webp",
+    "bytes": 155214,
+    "sha256": "abc215c749ac20c57d4d3d9dbd4b5fd2bb99821182474ad28d33e2076cbc6451"
+  },
+  {
+    "original": "img/soldar-min.webp",
+    "destination": "frontend/landing-page/assets/images/soldar-min.webp",
+    "bytes": 44766,
+    "sha256": "89c8593e9132d76f2b52ba1ee00837e6f945f37ffb51a774eb4f080e6ce5817a"
+  },
+  {
+    "original": "img/soldar.webp",
+    "destination": "frontend/landing-page/assets/images/soldar.webp",
+    "bytes": 804052,
+    "sha256": "358a9ab8b635d31930739dad4e67d49179b56cc62f08540d3e26bb6946ca3852"
+  },
+  {
+    "original": "img/super.webp",
+    "destination": "frontend/landing-page/assets/images/super.webp",
+    "bytes": 367964,
+    "sha256": "6fe7a34060b04216c9633ef8f6f7d83c8072973d80278840e10cc510f793bad8"
+  },
+  {
+    "original": "img/valor.webp",
+    "destination": "frontend/landing-page/assets/images/valor.webp",
+    "bytes": 9618,
+    "sha256": "6e4be34d89a5c43caa237552920bce72f3c4082f5cb0807191b9a3cdad3eb4f6"
+  },
+  {
+    "original": "img/video-1074570349075483.mp4",
+    "destination": "frontend/landing-page/assets/videos/video-1074570349075483.mp4",
+    "bytes": 2147822,
+    "sha256": "42e6b88320a198641da99eda1854ea8dccf1185215534a725bd081b774757953"
+  },
+  {
+    "original": "img/video1.mp4",
+    "destination": "frontend/landing-page/assets/videos/video1.mp4",
+    "bytes": 5553715,
+    "sha256": "db93d3c93ff5a2cd7d702d80cceab75ac00c700d9b35e97932a57ed43d878168"
+  },
+  {
+    "original": "img/vision.webp",
+    "destination": "frontend/landing-page/assets/images/vision.webp",
+    "bytes": 12916,
+    "sha256": "c7f323637d846ea3c49c1425d7998f8890f94082490a170eaa938b239e47c6b3"
+  },
+  {
+    "original": "models/logo.glb",
+    "destination": "frontend/landing-page/assets/models/logo.glb",
+    "bytes": 5652728,
+    "sha256": "bb6e15c91b53a02aa491953b5afb0432f044453baff85ea3fec20874f55b5f2b"
+  }
+]

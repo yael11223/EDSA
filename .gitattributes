@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Conservar los bytes de los originales al clonar en Windows o Linux.
+frontend/landing-page/**/*.html -text
+frontend/landing-page/css/*.css -text
+frontend/landing-page/js/team.js -text
+
+*.png binary
+*.webp binary
+*.mp4 binary
+*.glb binary
